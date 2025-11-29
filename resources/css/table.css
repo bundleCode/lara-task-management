@@ -1,0 +1,21 @@
+/* .table-responsive {
+    position: relative;
+}
+
+.table-responsive::after {
+    content: "↔ Scroll";
+    position: absolute;
+    right: 10px;
+    bottom: 5px;
+    font-size: 11px;
+    opacity: 0.5;
+} */
+
+/* MOBILE ONLY: make table text smaller */
+@media (max-width: 576px) {
+    .table-responsive table th,
+    .table-responsive table td {
+        font-size: 12px !important; /* adjust size here */
+        padding: 6px 8px !important; /* optional: shrink spacing */
+    }
+}
